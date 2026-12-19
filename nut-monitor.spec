@@ -1,7 +1,7 @@
 Summary:	NUT (Network UPS Tools) GUI Client
 Name:		nut-monitor
 Version:	1.1
-Release:	3
+Release:	4
 Group:		Monitoring
 License:	GPLv3+
 URL:		https://www.lestat.st/informatique/projets/nut-monitor-en
