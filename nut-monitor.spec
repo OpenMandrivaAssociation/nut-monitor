@@ -4,7 +4,7 @@ Version:	1.1
 Release:	4
 Group:		Monitoring
 License:	GPLv3+
-URL:		https://www.lestat.st/informatique/projets/nut-monitor-en
+URL:		https://networkupstools.org/
 Source0:	http://www.lestat.st/_media/informatique/projets/nut-monitor/%{name}-%{version}.tar.gz
 Requires:	pygtk2.0
 Requires:	pygtk2.0-libglade
